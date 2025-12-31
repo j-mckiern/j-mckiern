@@ -1,4 +1,4 @@
-## Hi there 👋
+Hi, I’m Jake. I’m a software developer interested in backend systems, automation, and AI, with a growing interest in data analytics and UI design.
 
 <!--
 **j-mckiern/j-mckiern** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
